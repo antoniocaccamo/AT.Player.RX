@@ -82,7 +82,7 @@
         <PackageReference Include="System.Runtime.CompilerServices.Unsafe" Version="4.5.2" />
         <PackageReference Include="System.Threading.Tasks.Extensions" Version="4.5.2" />
         <PackageReference Include="System.ValueTuple" Version="4.5.0" />
-        <PackageReference Include="YamlDotNet" Version="7.0.0" />
+        <PackageReference Include="YamlDotNet" Version="18.1.2" />
     </ItemGroup>
     <ItemGroup>
         <Reference Include="PresentationFramework.Aero" />
